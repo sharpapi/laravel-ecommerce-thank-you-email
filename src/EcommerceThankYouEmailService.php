@@ -53,6 +53,8 @@ class EcommerceThankYouEmailService extends SharpApiClient
      * @throws GuzzleException
      *
      * @api
+     *
+     * @deprecated The SharpAPI /ecommerce/thank_you_email endpoint stops working on 2027-06-16.
      */
     public function generateThankYouEmail(
         string $productName,
@@ -61,6 +63,8 @@ class EcommerceThankYouEmailService extends SharpApiClient
         ?string $voiceTone = null,
         ?string $context = null
     ): string {
+        trigger_error('generateThankYouEmail() is deprecated: the SharpAPI /ecommerce/thank_you_email endpoint stops working on 2027-06-16.', E_USER_DEPRECATED);
+
         $response = $this->makeRequest(
             'POST',
             '/ecommerce/thank_you_email',

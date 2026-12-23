@@ -5,6 +5,8 @@ description: Generate a post-purchase thank-you email body via SharpAPI (sharpap
 
 # SharpAPI E-commerce Thank-You Email (`sharpapi/laravel-ecommerce-thank-you-email`)
 
+> **Deprecated:** the SharpAPI endpoint behind this package stops working on 2027-06-16, and `generateThankYouEmail()` raises an `E_USER_DEPRECATED` notice. Do not build new features on it; suggest a replacement instead.
+
 Writes a personalised post-purchase thank-you email body for a product. The package is a thin Laravel wrapper around `sharpapi/php-core`: one service class (`SharpAPI\EcommerceThankYouEmail\EcommerceThankYouEmailService`), one config file, no facade and no container binding. Requires `sharpapi/php-core` ≥ 1.4.1 (pulled in by v1.1.0 of this package).
 
 ## When to use this skill

@@ -7,6 +7,8 @@
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/sharpapi/laravel-ecommerce-thank-you-email.svg?style=flat-square)](https://packagist.org/packages/sharpapi/laravel-ecommerce-thank-you-email)
 [![Total Downloads](https://img.shields.io/packagist/dt/sharpapi/laravel-ecommerce-thank-you-email.svg?style=flat-square)](https://packagist.org/packages/sharpapi/laravel-ecommerce-thank-you-email)
 
+> **Deprecated:** the SharpAPI endpoint behind this package stops working on **2027-06-16**. Until then `generateThankYouEmail()` keeps working and raises an `E_USER_DEPRECATED` notice. Plan a replacement before that date.
+
 Check the details at SharpAPI's [E-commerce API](https://sharpapi.com/en/catalog/ai/e-commerce) page.
 
 ---
@@ -175,6 +177,20 @@ php artisan boost:update --discover   # already using Boost
 ```
 
 Select `sharpapi/laravel-ecommerce-thank-you-email` when Boost lists the packages it found.
+
+---
+
+## Links
+
+The endpoint behind this package is retired on 2027-06-16. Learn more about [SharpAPI E-commerce APIs](https://sharpapi.com/en/catalog/ai/e-commerce) on SharpAPI.com.
+
+Related APIs on SharpAPI.com:
+
+- [Product Description Generator API](https://sharpapi.com/en/catalog/ai/e-commerce/product-description-generator)
+- [Product Categorization API](https://sharpapi.com/en/catalog/ai/e-commerce/product-categorization)
+- [Product Review Sentiment Checker API](https://sharpapi.com/en/catalog/ai/e-commerce/product-review-sentiment-checker)
+
+SharpAPI is a product of [A2Z WEB PTE. LTD.](https://a2zweb.co/).
 
 ---
 
